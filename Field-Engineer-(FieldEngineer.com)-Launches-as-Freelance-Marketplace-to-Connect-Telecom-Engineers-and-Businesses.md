@@ -1,7 +1,7 @@
 
 Powerful platform streamlines slow and costly talent/job search, interviewing, vetting, hiring and paying processes by transcending “old school recruitment hurdles.” 
 
-New York, NY – September 19, 2017 – Field Engineer ([fieldengineer](https://www.fieldengineer.com/)), a freelance marketplace designed to connect telecom engineers and telecom businesses based on a powerful platform that streamlines slow and costly talent/job search, interviewing, vetting, hiring and paying processes, has launched amidst a flurry of anticipation. Billed as a “simple process that eliminates barriers of the analog age,” the Fieldengineer.com platform targets businesses and talent who are looking to transcend “old school recruitment hurdles” and is already proving itself to be an indispensable global marketplace.
+New York, NY – September 19, 2017 – Field Engineer (), a freelance marketplace designed to connect telecom engineers and telecom businesses based on a powerful platform that streamlines slow and costly talent/job search, interviewing, vetting, hiring and paying processes, has launched amidst a flurry of anticipation. Billed as a “simple process that eliminates barriers of the analog age,” the Fieldengineer.com platform targets businesses and talent who are looking to transcend “old school recruitment hurdles” and is already proving itself to be an indispensable global marketplace.
 
 “The New York-based brains behind Field engineer marketplace live, breathe and bleed telecom,” explains Malik Zakaria, founder and CEO of Fieldengineer.com. “As such, we’re dedicated to directly connecting telecom field engineers and the businesses that hire them to unleash opportunities in an era of ‘insatiable digital demand;’ indeed, regardless of where an individual is in the world, Field Engineer marketplace connects engineers and telecoms every day, proving that nowhere is too far away – and that even remote jobs can be handled easily through our global platform.”
 
@@ -28,4 +28,4 @@ Field Engineer is an online, on-demand field service marketplace. It solves the 
 More than 15,000 skilled field engineers in 145 countries are on the platform, and more than 5,000 jobs have been completed to date. Field Engineer is available for iOS and Android through the App Store and Google Play. For more information, visit www.fieldengineer.com.
 
 
-Fieldengineer.com office is located at 77 Water Street in New York. For more information visit [fieldengineer](https://www.fieldengineer.com/).
+Fieldengineer.com office is located at 77 Water Street in New York. For more information visit .
