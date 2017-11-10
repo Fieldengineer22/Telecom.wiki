@@ -1,4 +1,4 @@
-A person who seeks [freelance telecom jobs](https://www.fieldengineer.com/blogs/ten-things-keep-mind-applying-freelance-jobs-telecom-industry/) should be someone well enough trained in the field that they seek employment. Proper skills and training are required to do some jobs, not the least of which are in the telecom industry. If you have never worked in the industry or do not have the education levels required for certain jobs, then perhaps freelancing in this field is not for you.
+A person who seeks [freelance telecom jobs](https://www.fieldengineer.com/blogs/) should be someone well enough trained in the field that they seek employment. Proper skills and training are required to do some jobs, not the least of which are in the telecom industry. If you have never worked in the industry or do not have the education levels required for certain jobs, then perhaps freelancing in this field is not for you.
 
 Your Income Relies On You
 
