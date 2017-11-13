@@ -1,0 +1,1 @@
+Definition of What is Dark Fiber, sometimes spelled as “dark Fiber”, or “unlit Fiber” is defined as being an unused optical Fiber cable or networks, which are usually used in Fiber-optic communication. This cable, or group of cables, may be set in place, but they are usually not being used at the current time.[READ MORE](https://www.fieldengineer.com/blogs/what-is-dark-fiber/)
