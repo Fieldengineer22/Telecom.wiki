@@ -1,0 +1,1 @@
+We are living in the epoch whereby technological advancement is at its apogee. Notably, there is the critical element of network transmission in the world of technology. There are two main types of network transmission that include the cabled transmission and the wireless transmission of the network.[READ MORE](https://www.fieldengineer.com/blogs/what-is-wireless-lan/)
