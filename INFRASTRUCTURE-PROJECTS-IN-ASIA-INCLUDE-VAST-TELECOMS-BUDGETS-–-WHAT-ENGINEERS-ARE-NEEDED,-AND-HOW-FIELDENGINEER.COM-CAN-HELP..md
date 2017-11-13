@@ -1,0 +1,3 @@
+Steady infrastructure investment financing telecommunications growth in Asia has led to a considerable demand for engineering talent to fill telecommunications jobs.
+
+According to the Asian Development Bank (ADB), the investment needed in telecommunications from 2016 to 2030 will reach $2.3 trillion.[READ MORE](https://www.fieldengineer.com/blogs/infrastructure-projects-asia-include-vast-telecoms-budgets-engineers-needed-fieldengineer-com-can-help/)
