@@ -1,0 +1,1 @@
+Engineering freelance has never been easier or, indeed, more in demand. Why is “freelance” the keyword here? Because construction processes are lengthy and expensive, and, quite often, the most skilled field engineers are located elsewhere. Time to put a stop to that![READ MORE](https://www.fieldengineer.com/blogs/engineering-freelance/)
