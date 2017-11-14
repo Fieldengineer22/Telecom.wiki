@@ -1,2 +1,2 @@
 Conflict in the workplace among employees is inevitable. Wherever there are people gathered voicing their opinions, there are some disagreements that are bound to happen. Conflict in the workplace may happen several times. It could start because of minor differences.
-Conflict resolution in the workplace among employees should be your topmost priority. You should be aware that arguments tend to happen more often than not.[https://github.com/Fieldengineer22/Telecom/wiki/CONFLICT-IN-THE-WORKPLACE:-A-WASTE-OF-TIME-&-ENERGY](READ MORE)
+Conflict resolution in the workplace among employees should be your topmost priority. You should be aware that arguments tend to happen more often than not.[READ MORE](https://www.fieldengineer.com/blogs/conflict-workplace/)
