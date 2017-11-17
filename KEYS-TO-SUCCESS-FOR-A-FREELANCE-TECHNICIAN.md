@@ -1,0 +1,2 @@
+If you are considering a career as a freelance service technician, you may think that all you need is great skills. While this is partially true, it is not the #1 factor in determining whether you become the top pick for when work is available. The main factor that companies consider when picking a technician is dependability.
+In most cases, the company wants to deliver excellent customer service as opposed to just getting the job done eventually. [READ MORE](https://www.fieldengineer.com/blogs/keys-success-freelance-technician/)
