@@ -1,0 +1,1 @@
+Job interviews are very stressful. There is a lot of pressure, and you know that if the interview goes successfully, it can change your life for good. There is a lot of preparation to be done. No matter how anxious you feel, you have to be confident.
