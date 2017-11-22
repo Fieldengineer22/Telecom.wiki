@@ -1,1 +1,3 @@
 Job interviews are very stressful. There is a lot of pressure, and you know that if the interview goes successfully, it can change your life for good. There is a lot of preparation to be done. No matter how anxious you feel, you have to be confident.
+
+If you aim to become a field engineer, then you need to be prepared for the questions that will be asked during the interview. You need to take into account the things you should do in an interview and the things you should never ask during an interview. Some of the questions raised in a job interview with field service engineer are the following:[READ MORE](https://www.fieldengineer.com/blogs/7-things-never-interview/)
